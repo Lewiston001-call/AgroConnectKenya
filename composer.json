@@ -1,0 +1,15 @@
+{
+    "name": "agroconnect/platform",
+    "description": "AgroConnect Kenya agricultural marketplace",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "lewsimulama254@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "7.2.0",
+        "phpoffice/phpspreadsheet": "5.12.0"
+    }
+}
